@@ -8,20 +8,21 @@ echo -e "welcome to HackerTyper \n This game is a recreation from the website ha
 sleep 1
 echo ""
 echo "If youd like the explanation of this press 1, else press 2 (then hit enter)"
-read input 
+read ever
 
-case $input in 
+case $ever in 
    1)
-   	echo "hackertyper.net is a game for users to pretend to hack. Its a game that has been in the internet since 2011"
-   	sleep 1
-   	echo ""
-   	echo "This script aims to recreate the feeling and simplicity that the game has"
-   	echo "thats all there is! :)"
-   	sleep 2
-   	echo "once typing in your username, when it says start typing, just type"
-   	echo "without regard of anything, and it will automatically give you the words!"
-   	sleep 4
-
+    echo "this is a recreation of Hacker Typer which is a novelty website created in 2011 that simulates rapid 'hacking' or coding on a dark terminal screen as you press keys on your keyboard"
+    echo "This script has two different functions, one is manually typing the letters and another which automatically types it out."
+    echo "The script can be used in various ways like taking a break from work, ..., and just acting cool"
+    echo "In the manual or auto mode, there are two sets of words, one is the option for docs and the other is for straight code"
+    echo "this in turn gives you a variaty on options."
+    echo "when finishing the prompts given, and in manual mode, please start typing random letters in any order, it will auto replace meaningless stuff with a fixed script."
+    echo "explanation of settings:"
+    echo "1) manual and auto mode means if you want to actually type random stuff or you want to let the computer do it for you."
+    echo "2) [MANUAL ONLY] the typing speed makes inputs paste more letters per input, for example pressing a letter would intern display five."
+    echo "thats it, press enter to continue:"
+    read $aoshdagueiqui
    	;;
 
    2)
@@ -71,21 +72,24 @@ echo "starting boot up..."
 sleep 2
 clear
 echo "To boot up manual mode press 1 and to boot up auto mode press 2"
-read $input 
+
+read input
 
 case $input in 
- 1)
-   echo "bootin up manual"
-   source Manual.sh  
-   ;;
- 2)
-   echo "bootin up auto"
-   source Auto.sh
-   ;;
- *)
-   echo "ur fried, booting up manual"
-   source Manual.sh 
-   ;;  
+  1)
+    echo "bootin up manual"
+    source Manual.sh  
+    ;;
+ 
+  2)
+    echo "bootin up auto"
+    source Auto.sh
+    ;;
+ 
+  *)
+    echo "ur fried, booting up manual"
+    source Manual.sh 
+    ;;  
 esac
 
 exit 0
